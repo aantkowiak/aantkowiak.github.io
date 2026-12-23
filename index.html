@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AtomAnt: aplikacje na telefon</title>
+<meta name="description" content="AtomAnt (EQUILIBRIUM Adrian Antkowiak) tworzy aplikację Focus O'Clock, zegar, który mówi, która godzina i co teraz robić.">
+<link rel="icon" href="focus-oclock.png">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 18px/1.6 system-ui, sans-serif; color: #FBF5E9; background: #0D1730 linear-gradient(#22365F, #0D1730) no-repeat; min-height: 100vh; }
+  main { max-width: 44rem; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+  h1 { font-size: clamp(2.4rem, 9vw, 3.6rem); line-height: 1.05; letter-spacing: -.02em; }
+  h2 { font-size: 1.6rem; line-height: 1.2; margin-bottom: .5rem; }
+  .firm { margin-top: .75rem; color: #C9D2E6; }
+  .app { display: flex; gap: 1.75rem; align-items: flex-start; margin: 3.5rem 0; }
+  .app img { width: 7.5rem; height: 7.5rem; border-radius: 1.6rem; flex: none; }
+  .app p + p { margin-top: .75rem; }
+  [lang="en"] { color: #C9D2E6; }
+  a { color: #FF9A80; text-underline-offset: .2em; }
+  footer { border-top: 1px solid #FBF5E933; padding-top: 1.5rem; }
+  @media (max-width: 34rem) { .app { flex-direction: column; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>AtomAnt</h1>
+  <p class="firm">EQUILIBRIUM Adrian Antkowiak, Polska</p>
+
+  <section class="app">
+    <img src="focus-oclock.png" alt="" width="120" height="120">
+    <div>
+      <h2>Focus O'Clock</h2>
+      <p>Zegar na telefon, który mówi na głos, która godzina, i przypomina zadanie na teraz. Wersja na Androida jest w przygotowaniu.</p>
+      <p lang="en">A phone clock that says the time out loud and reminds you of your current task. The Android version is coming.</p>
+      <p><a href="/focus-oclock/">Polityka prywatności / Privacy policy</a></p>
+    </div>
+  </section>
+
+  <footer>Kontakt / Contact: <a href="mailto:antkowiak.adrian@gmail.com">antkowiak.adrian@gmail.com</a></footer>
+</main>
+</body>
+</html>
